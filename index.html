@@ -1,0 +1,2268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+
+<!-- FONT TIẾNG VIỆT -->
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet">
+
+
+<style>
+
+/* =================================================
+   CƠ BẢN
+================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:
+        "Be Vietnam Pro",
+        Arial,
+        sans-serif;
+
+    background: #090014;
+
+    color: white;
+
+    overflow-x: hidden;
+
+    line-height: 1.7;
+}
+
+
+/* =================================================
+   NỀN
+================================================= */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255,70,150,.18),
+            transparent 28%
+        ),
+
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(130,70,255,.18),
+            transparent 28%
+        );
+
+    pointer-events: none;
+
+    z-index: -2;
+}
+
+
+.stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    background-image:
+
+        radial-gradient(
+            white 1px,
+            transparent 1px
+        ),
+
+        radial-gradient(
+            white 1px,
+            transparent 1px
+        );
+
+    background-size:
+        100px 100px,
+        170px 170px;
+
+    background-position:
+        0 0,
+        40px 60px;
+
+    opacity: .3;
+
+    z-index: -1;
+}
+
+
+/* =================================================
+   MÀN HÌNH MỞ QUÀ
+================================================= */
+
+#welcome {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            #2b082d,
+            #090014 70%
+        );
+
+    transition:
+
+        opacity 1s ease,
+
+        visibility 1s ease;
+}
+
+
+#welcome.hide {
+
+    opacity: 0;
+
+    visibility: hidden;
+}
+
+
+.welcome-content {
+
+    padding: 30px;
+
+    animation:
+        welcomeAppear 1.5s ease;
+}
+
+
+.welcome-small {
+
+    color: #ffb6d9;
+
+    font-size: 14px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 25px;
+}
+
+
+.gift {
+
+    font-size: 80px;
+
+    margin-bottom: 10px;
+
+    animation:
+        giftFloat 2s infinite ease-in-out;
+}
+
+
+.welcome-title {
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(
+            45px,
+            10vw,
+            85px
+        );
+
+    color: #ff9acb;
+
+    margin-bottom: 20px;
+}
+
+
+.welcome-text {
+
+    color: #ddd;
+
+    font-size: 17px;
+
+    margin-bottom: 25px;
+}
+
+
+.open-button {
+
+    margin-top: 20px;
+
+    padding:
+        16px 38px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff4f9a,
+            #9b5cff
+        );
+
+    color: white;
+
+    font-family:
+        "Be Vietnam Pro",
+        sans-serif;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 35px
+        rgba(
+            255,
+            70,
+            150,
+            .35
+        );
+
+    transition:
+        transform .3s;
+}
+
+
+.open-button:hover {
+
+    transform:
+        scale(1.08);
+}
+
+
+/* =================================================
+   HERO
+================================================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    position: relative;
+}
+
+
+.hero-content {
+
+    animation:
+        fadeUp 2s ease;
+}
+
+
+.small-title {
+
+    font-size: 14px;
+
+    letter-spacing: 5px;
+
+    color: #ffb6d9;
+
+    margin-bottom: 25px;
+}
+
+
+.hero h1 {
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(
+            52px,
+            10vw,
+            110px
+        );
+
+    line-height: 1.1;
+
+    background:
+        linear-gradient(
+            90deg,
+            #fff,
+            #ff8fc7,
+            #fff
+        );
+
+    background-size: 200%;
+
+    -webkit-background-clip: text;
+
+    background-clip: text;
+
+    color: transparent;
+
+    animation:
+        shine 4s infinite linear;
+}
+
+
+.hero h2 {
+
+    margin-top: 25px;
+
+    font-size:
+        clamp(
+            18px,
+            4vw,
+            30px
+        );
+
+    font-weight: 300;
+
+    color: #ffd7e9;
+}
+
+
+.heart {
+
+    font-size: 60px;
+
+    margin-top: 30px;
+
+    animation:
+        heartbeat 1.3s infinite;
+}
+
+
+.scroll {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    color: #aaa;
+
+    font-size: 13px;
+
+    animation:
+        float 2s infinite ease-in-out;
+}
+
+
+/* =================================================
+   SECTION
+================================================= */
+
+section:not(#welcome) {
+
+    min-height: 100vh;
+
+    padding:
+        100px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.container {
+
+    width:
+        min(
+            1000px,
+            100%
+        );
+
+    text-align: center;
+}
+
+
+.section-title {
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size:
+        clamp(
+            34px,
+            6vw,
+            60px
+        );
+
+    color: #ff9acb;
+
+    margin-bottom: 25px;
+}
+
+
+.subtitle {
+
+    color: #ccc;
+
+    max-width: 700px;
+
+    margin: auto;
+
+    line-height: 1.9;
+
+    font-weight: 300;
+}
+
+
+/* =================================================
+   LÁ THƯ
+================================================= */
+
+.letter {
+
+    margin:
+        50px auto 0;
+
+    max-width: 750px;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .07
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            150,
+            200,
+            .25
+        );
+
+    backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+        0 0 50px
+        rgba(
+            255,
+            80,
+            160,
+            .12
+        );
+
+    text-align: left;
+}
+
+
+.letter p {
+
+    color: #f5dce9;
+
+    margin-bottom: 20px;
+
+    line-height: 2;
+
+    font-size: 16px;
+}
+
+
+.signature {
+
+    text-align: right;
+
+    color: #ff9acb !important;
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-style: italic;
+
+    font-size: 22px;
+}
+
+
+/* =================================================
+   ALBUM ẢNH
+================================================= */
+
+.album-wrapper {
+
+    position: relative;
+
+    width: 100%;
+
+    margin-top: 50px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.album {
+
+    width: 100%;
+
+    display: flex;
+
+    gap: 25px;
+
+    overflow-x: auto;
+
+    scroll-behavior: smooth;
+
+    scroll-snap-type: x mandatory;
+
+    scrollbar-width: none;
+
+    padding:
+        20px 5px 30px;
+}
+
+
+.album::-webkit-scrollbar {
+
+    display: none;
+}
+
+
+.album-photo {
+
+    flex:
+        0 0 70%;
+
+    height: 500px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 25px;
+
+    scroll-snap-align: center;
+
+    background: #210b25;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            150,
+            200,
+            .25
+        );
+
+    box-shadow:
+        0 15px 50px
+        rgba(
+            0,
+            0,
+            0,
+            .35
+        );
+
+    transition:
+        transform .4s;
+}
+
+
+.album-photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition:
+        transform .6s;
+}
+
+
+.album-photo:hover img {
+
+    transform:
+        scale(1.05);
+}
+
+
+.album-photo::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(
+                0,
+                0,
+                0,
+                .4
+            ),
+            transparent 45%
+        );
+
+    pointer-events: none;
+}
+
+
+.photo-number {
+
+    position: absolute;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    z-index: 2;
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+    backdrop-filter:
+        blur(10px);
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .3
+        );
+
+    color: white;
+
+    font-size: 13px;
+}
+
+
+/* =================================================
+   NÚT CHUYỂN ẢNH
+================================================= */
+
+.album-btn {
+
+    position: absolute;
+
+    z-index: 10;
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .25
+        );
+
+    background:
+        rgba(
+            30,
+            0,
+            30,
+            .8
+        );
+
+    backdrop-filter:
+        blur(10px);
+
+    color: white;
+
+    font-size: 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0;
+
+    margin: 0;
+
+    cursor: pointer;
+
+    transition:
+        transform .3s;
+}
+
+
+.album-btn:hover {
+
+    transform:
+        scale(1.1);
+
+    background:
+        rgba(
+            255,
+            80,
+            160,
+            .5
+        );
+}
+
+
+.album-btn.prev {
+
+    left: -20px;
+}
+
+
+.album-btn.next {
+
+    right: -20px;
+}
+
+
+/* =================================================
+   DOT
+================================================= */
+
+.album-dots {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 5px;
+}
+
+
+.dot {
+
+    width: 8px;
+
+    height: 8px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .25
+        );
+
+    transition:
+        width .3s;
+}
+
+
+.dot.active {
+
+    width: 25px;
+
+    border-radius: 10px;
+
+    background:
+        #ff75b8;
+}
+
+
+.swipe-text {
+
+    margin-top: 18px;
+
+    color: #888;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =================================================
+   ĐẾM NGƯỢC
+================================================= */
+
+.countdown {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 50px;
+
+    flex-wrap: wrap;
+}
+
+
+.time {
+
+    width: 120px;
+
+    padding:
+        20px 10px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .06
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            150,
+            200,
+            .2
+        );
+}
+
+
+.time span {
+
+    display: block;
+
+    font-size: 38px;
+
+    color: #ff9acb;
+
+    font-weight: 600;
+}
+
+
+.time small {
+
+    color: #aaa;
+}
+
+
+/* =================================================
+   BUTTON
+================================================= */
+
+button {
+
+    margin-top: 40px;
+
+    padding:
+        15px 35px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff4f9a,
+            #9b5cff
+        );
+
+    color: white;
+
+    font-family:
+        "Be Vietnam Pro",
+        sans-serif;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+        transform .3s;
+
+    box-shadow:
+        0 10px 30px
+        rgba(
+            255,
+            70,
+            150,
+            .25
+        );
+}
+
+
+button:hover {
+
+    transform:
+        scale(1.08);
+}
+
+
+/* =================================================
+   NÚT NHẠC
+================================================= */
+
+.music {
+
+    position: fixed;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .2
+        );
+
+    background:
+        rgba(
+            30,
+            0,
+            30,
+            .8
+        );
+
+    backdrop-filter:
+        blur(10px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    z-index: 100;
+
+    font-size: 22px;
+}
+
+
+/* =================================================
+   TIM BAY
+================================================= */
+
+.floating-heart {
+
+    position: fixed;
+
+    bottom: -50px;
+
+    pointer-events: none;
+
+    animation:
+        rise linear forwards;
+
+    z-index: 50;
+}
+
+
+/* =================================================
+   PHÁO GIẤY
+================================================= */
+
+.confetti {
+
+    position: fixed;
+
+    width: 8px;
+
+    height: 12px;
+
+    top: -20px;
+
+    z-index: 999;
+
+    pointer-events: none;
+
+    animation:
+        fall linear forwards;
+}
+
+
+/* =================================================
+   FOOTER
+================================================= */
+
+footer {
+
+    padding:
+        50px 20px;
+
+    text-align: center;
+
+    color: #888;
+
+    font-size: 14px;
+}
+
+
+footer span {
+
+    color: #ff76b6;
+}
+
+
+/* =================================================
+   ANIMATION
+================================================= */
+
+@keyframes welcomeAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            scale(.95);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+@keyframes giftFloat {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0)
+            rotate(-5deg);
+    }
+
+    50% {
+
+        transform:
+            translateY(-15px)
+            rotate(5deg);
+    }
+}
+
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(40px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@keyframes shine {
+
+    from {
+
+        background-position:
+            0%;
+    }
+
+    to {
+
+        background-position:
+            200%;
+    }
+}
+
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+
+        transform:
+            scale(1);
+    }
+
+    50% {
+
+        transform:
+            scale(1.25);
+    }
+}
+
+
+@keyframes float {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            translateY(-10px);
+    }
+}
+
+
+@keyframes rise {
+
+    to {
+
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+@keyframes fall {
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media(max-width:700px) {
+
+    .album {
+
+        gap: 15px;
+
+        padding:
+            15px 20px 25px;
+    }
+
+
+    .album-photo {
+
+        flex:
+            0 0 85%;
+
+        height: 430px;
+
+        border-radius: 22px;
+    }
+
+
+    .album-btn {
+
+        display: none;
+    }
+
+
+    .letter {
+
+        padding: 25px;
+    }
+
+
+    .time {
+
+        width: 90px;
+    }
+
+
+    .time span {
+
+        font-size: 28px;
+    }
+
+
+    .hero h1 {
+
+        font-size: 55px;
+    }
+
+}
+
+
+/* DESKTOP */
+
+@media(min-width:701px) {
+
+    .album-photo {
+
+        flex:
+            0 0 70%;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="stars"></div>
+
+
+<!-- =================================================
+     MÀN HÌNH MỞ QUÀ
+================================================= -->
+
+<div id="welcome">
+
+    <div class="welcome-content">
+
+        <div class="welcome-small">
+            MỘT MÓN QUÀ NHỎ DÀNH CHO BẠN
+        </div>
+
+
+        <div class="gift">
+            🎁
+        </div>
+
+
+        <div class="welcome-title">
+            Happy Birthday
+        </div>
+
+
+        <div class="welcome-text">
+            Có một điều đặc biệt đang chờ bạn...
+        </div>
+
+
+        <button
+            class="open-button"
+            onclick="openWebsite()"
+        >
+            💝 Mở món quà
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =================================================
+     HERO
+================================================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            MỘT NGÀY THẬT ĐẶC BIỆT
+        </div>
+
+
+        <!-- SỬA TÊN NGƯỜI NHẬN -->
+
+        <h1>
+            Happy Birthday
+        </h1>
+
+
+        <h2>
+            Gửi đến một người thật đặc biệt ❤️
+        </h2>
+
+
+        <div class="heart">
+            ♥
+        </div>
+
+    </div>
+
+
+    <div class="scroll">
+        ↓ Cuộn xuống nhé ↓
+    </div>
+
+</section>
+
+
+<!-- =================================================
+     LỜI CHÚC
+================================================= -->
+
+<section>
+
+<div class="container">
+
+    <div class="section-title">
+        Một lời chúc dành cho em
+    </div>
+
+
+    <p class="subtitle">
+
+        Có những người xuất hiện trong cuộc đời,
+        không cần quá ồn ào nhưng lại khiến
+        mọi thứ trở nên đẹp hơn.
+
+    </p>
+
+
+    <div class="letter">
+
+        <p>
+            Gửi người đặc biệt của anh ❤️
+        </p>
+
+
+        <p>
+
+            Hôm nay là một ngày thật đặc biệt,
+            bởi vì ngày này đã mang một người
+            tuyệt vời đến với thế giới.
+
+        </p>
+
+
+        <p>
+
+            Chúc em tuổi mới luôn vui vẻ,
+            luôn xinh đẹp, luôn giữ được
+            nụ cười trên môi và gặp thật nhiều
+            điều tốt đẹp.
+
+        </p>
+
+
+        <p>
+
+            Mong rằng những điều em mong muốn
+            sẽ dần trở thành hiện thực.
+            Mong mỗi ngày của em đều có những
+            khoảnh khắc khiến em mỉm cười.
+
+        </p>
+
+
+        <p>
+
+            Và nếu một ngày nào đó em cảm thấy
+            mệt mỏi, hãy nhớ rằng vẫn luôn có
+            một người âm thầm mong em được
+            hạnh phúc.
+
+        </p>
+
+
+        <p>
+
+            Chúc mừng sinh nhật.
+            Tuổi mới thật rực rỡ nhé! 🌹
+
+        </p>
+
+
+        <p class="signature">
+
+            From someone who loves you ❤️
+
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =================================================
+     ALBUM 5 ẢNH
+================================================= -->
+
+<section>
+
+<div class="container">
+
+
+    <div class="section-title">
+        Những khoảnh khắc đẹp
+    </div>
+
+
+    <p class="subtitle">
+
+        Những kỷ niệm mà chúng ta sẽ luôn nhớ ❤️
+
+    </p>
+
+
+    <div class="album-wrapper">
+
+
+        <button
+            class="album-btn prev"
+            onclick="moveAlbum(-1)"
+        >
+            ‹
+        </button>
+
+
+        <div
+            class="album"
+            id="album"
+        >
+
+
+            <!-- ẢNH 1 -->
+
+            <div class="album-photo">
+
+                <img
+                    src="image1.jpg"
+                    alt="Kỷ niệm 1"
+                >
+
+                <div class="photo-number">
+                    01
+                </div>
+
+            </div>
+
+
+            <!-- ẢNH 2 -->
+
+            <div class="album-photo">
+
+                <img
+                    src="image2.jpg"
+                    alt="Kỷ niệm 2"
+                >
+
+                <div class="photo-number">
+                    02
+                </div>
+
+            </div>
+
+
+            <!-- ẢNH 3 -->
+
+            <div class="album-photo">
+
+                <img
+                    src="image3.jpg"
+                    alt="Kỷ niệm 3"
+                >
+
+                <div class="photo-number">
+                    03
+                </div>
+
+            </div>
+
+
+            <!-- ẢNH 4 -->
+
+            <div class="album-photo">
+
+                <img
+                    src="image4.jpg"
+                    alt="Kỷ niệm 4"
+                >
+
+                <div class="photo-number">
+                    04
+                </div>
+
+            </div>
+
+
+            <!-- ẢNH 5 -->
+
+            <div class="album-photo">
+
+                <img
+                    src="image5.jpg"
+                    alt="Kỷ niệm 5"
+                >
+
+                <div class="photo-number">
+                    05
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            class="album-btn next"
+            onclick="moveAlbum(1)"
+        >
+            ›
+        </button>
+
+
+    </div>
+
+
+    <div
+        class="album-dots"
+        id="albumDots"
+    >
+
+        <span class="dot active"></span>
+
+        <span class="dot"></span>
+
+        <span class="dot"></span>
+
+        <span class="dot"></span>
+
+        <span class="dot"></span>
+
+    </div>
+
+
+    <p class="swipe-text">
+
+        ← Vuốt sang để xem kỷ niệm →
+
+    </p>
+
+
+</div>
+
+</section>
+
+
+<!-- =================================================
+     ĐẾM NGƯỢC
+================================================= -->
+
+<section>
+
+<div class="container">
+
+
+    <div class="section-title">
+        Khoảnh khắc đặc biệt
+    </div>
+
+
+    <p class="subtitle">
+
+        Đếm ngược đến ngày sinh nhật 🎂
+
+    </p>
+
+
+    <div class="countdown">
+
+
+        <div class="time">
+
+            <span id="days">
+                00
+            </span>
+
+            <small>
+                Ngày
+            </small>
+
+        </div>
+
+
+        <div class="time">
+
+            <span id="hours">
+                00
+            </span>
+
+            <small>
+                Giờ
+            </small>
+
+        </div>
+
+
+        <div class="time">
+
+            <span id="minutes">
+                00
+            </span>
+
+            <small>
+                Phút
+            </small>
+
+        </div>
+
+
+        <div class="time">
+
+            <span id="seconds">
+                00
+            </span>
+
+            <small>
+                Giây
+            </small>
+
+        </div>
+
+
+    </div>
+
+
+    <button
+        onclick="celebrate(true)"
+    >
+        🎁 Nhấn vào đây
+    </button>
+
+
+</div>
+
+</section>
+
+
+<footer>
+
+    Made with
+    <span>♥</span>
+    for someone special
+
+</footer>
+
+
+<!-- =================================================
+     NÚT NHẠC
+================================================= -->
+
+<div
+    class="music"
+    id="musicButton"
+    onclick="toggleMusic()"
+>
+    🎵
+</div>
+
+
+<audio
+    id="music"
+    loop
+    preload="auto"
+>
+
+    <source
+        src="music.mp3"
+        type="audio/mpeg"
+    >
+
+</audio>
+
+
+<script>
+
+/* =================================================
+   NGÀY SINH NHẬT
+
+   ĐỔI NGÀY TẠI ĐÂY
+
+   Ví dụ:
+   15/08/2026
+
+   Viết:
+   2026-08-15
+================================================= */
+
+const birthday =
+    new Date(
+        "2026-08-14 00:00:00"
+    ).getTime();
+
+
+/* =================================================
+   COUNTDOWN
+================================================= */
+
+function updateCountdown() {
+
+    const now =
+        new Date().getTime();
+
+
+    const distance =
+        birthday - now;
+
+
+    if (distance <= 0) {
+
+        document.getElementById(
+            "days"
+        ).innerText = "00";
+
+
+        document.getElementById(
+            "hours"
+        ).innerText = "00";
+
+
+        document.getElementById(
+            "minutes"
+        ).innerText = "00";
+
+
+        document.getElementById(
+            "seconds"
+        ).innerText = "00";
+
+
+        return;
+    }
+
+
+    const days =
+        Math.floor(
+            distance /
+            (
+                1000 *
+                60 *
+                60 *
+                24
+            )
+        );
+
+
+    const hours =
+        Math.floor(
+            (
+                distance %
+                (
+                    1000 *
+                    60 *
+                    60 *
+                    24
+                )
+            )
+            /
+            (
+                1000 *
+                60 *
+                60
+            )
+        );
+
+
+    const minutes =
+        Math.floor(
+            (
+                distance %
+                (
+                    1000 *
+                    60 *
+                    60
+                )
+            )
+            /
+            (
+                1000 *
+                60
+            )
+        );
+
+
+    const seconds =
+        Math.floor(
+            (
+                distance %
+                (
+                    1000 *
+                    60
+                )
+            )
+            /
+            1000
+        );
+
+
+    document.getElementById(
+        "days"
+    ).innerText =
+        String(days)
+        .padStart(2, "0");
+
+
+    document.getElementById(
+        "hours"
+    ).innerText =
+        String(hours)
+        .padStart(2, "0");
+
+
+    document.getElementById(
+        "minutes"
+    ).innerText =
+        String(minutes)
+        .padStart(2, "0");
+
+
+    document.getElementById(
+        "seconds"
+    ).innerText =
+        String(seconds)
+        .padStart(2, "0");
+}
+
+
+setInterval(
+    updateCountdown,
+    1000
+);
+
+
+updateCountdown();
+
+
+/* =================================================
+   MỞ WEBSITE + NHẠC
+================================================= */
+
+const music =
+    document.getElementById(
+        "music"
+    );
+
+
+const musicButton =
+    document.getElementById(
+        "musicButton"
+    );
+
+
+let playing = false;
+
+
+function openWebsite() {
+
+
+    music.play()
+        .then(() => {
+
+            playing = true;
+
+            musicButton.innerText =
+                "🔊";
+
+        })
+        .catch(() => {
+
+            console.log(
+                "Không thể tự phát nhạc."
+            );
+
+        });
+
+
+    document
+        .getElementById("welcome")
+        .classList.add("hide");
+
+
+    document.body.style.overflowY =
+        "auto";
+
+
+    celebrate(false);
+}
+
+
+/* =================================================
+   NÚT NHẠC
+================================================= */
+
+function toggleMusic() {
+
+
+    if (!playing) {
+
+        music.play()
+            .then(() => {
+
+                playing = true;
+
+                musicButton.innerText =
+                    "🔊";
+
+            });
+
+    }
+
+    else {
+
+        music.pause();
+
+        playing = false;
+
+        musicButton.innerText =
+            "🎵";
+    }
+}
+
+
+/* =================================================
+   TIM BAY
+================================================= */
+
+function createHeart() {
+
+
+    const heart =
+        document.createElement(
+            "div"
+        );
+
+
+    heart.className =
+        "floating-heart";
+
+
+    const hearts = [
+        "❤️",
+        "💕",
+        "💗",
+        "💖",
+        "💘"
+    ];
+
+
+    heart.innerText =
+        hearts[
+            Math.floor(
+                Math.random() *
+                hearts.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random() *
+        100 +
+        "vw";
+
+
+    heart.style.fontSize =
+        (
+            15 +
+            Math.random() *
+            25
+        ) +
+        "px";
+
+
+    heart.style.animationDuration =
+        (
+            5 +
+            Math.random() *
+            5
+        ) +
+        "s";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(
+        () => heart.remove(),
+        10000
+    );
+}
+
+
+setInterval(
+    createHeart,
+    800
+);
+
+
+/* =================================================
+   PHÁO GIẤY
+================================================= */
+
+function celebrate(showAlert) {
+
+
+    for (
+        let i = 0;
+        i < 120;
+        i++
+    ) {
+
+
+        const confetti =
+            document.createElement(
+                "div"
+            );
+
+
+        confetti.className =
+            "confetti";
+
+
+        confetti.style.left =
+            Math.random() *
+            100 +
+            "vw";
+
+
+        confetti.style.animationDuration =
+            (
+                2 +
+                Math.random() *
+                4
+            ) +
+            "s";
+
+
+        confetti.style.background =
+            `hsl(
+                ${Math.random() * 360},
+                100%,
+                70%
+            )`;
+
+
+        document.body.appendChild(
+            confetti
+        );
+
+
+        setTimeout(
+            () => confetti.remove(),
+            6000
+        );
+    }
+
+
+    if (showAlert) {
+
+        alert(
+            "🎂 Chúc mừng sinh nhật! ❤️"
+        );
+    }
+}
+
+
+/* =================================================
+   ALBUM ẢNH
+================================================= */
+
+const album =
+    document.getElementById(
+        "album"
+    );
+
+
+const dots =
+    document.querySelectorAll(
+        ".dot"
+    );
+
+
+function moveAlbum(direction) {
+
+
+    const card =
+        album.querySelector(
+            ".album-photo"
+        );
+
+
+    const gap =
+        window.innerWidth <= 700
+        ? 15
+        : 25;
+
+
+    const amount =
+        card.offsetWidth +
+        gap;
+
+
+    album.scrollBy({
+
+        left:
+            direction *
+            amount,
+
+        behavior:
+            "smooth"
+    });
+}
+
+
+/* =================================================
+   CẬP NHẬT DOT
+================================================= */
+
+album.addEventListener(
+    "scroll",
+    updateDots
+);
+
+
+function updateDots() {
+
+
+    const card =
+        album.querySelector(
+            ".album-photo"
+        );
+
+
+    const gap =
+        window.innerWidth <= 700
+        ? 15
+        : 25;
+
+
+    const index =
+        Math.round(
+            album.scrollLeft /
+            (
+                card.offsetWidth +
+                gap
+            )
+        );
+
+
+    dots.forEach(
+        (dot, i) => {
+
+            dot.classList.toggle(
+                "active",
+                i === index
+            );
+
+        }
+    );
+}
+
+</script>
+
+</body>
+</html>
